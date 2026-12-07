@@ -1,0 +1,41 @@
+{
+  "title": "TABLE TOPIC TIME!!!",
+  "defaultTheme": "behind-the-background",
+  "timer": { "green": 60, "yellow": 90, "red": 120 },
+  "themes": [
+    {
+      "id": "behind-the-background",
+      "name": "Behind the Background",
+      "subtitle": "Everything has a hidden side. Pick one and find out what's behind it;",
+      "questions": [
+        { "id": "iceberg", "name": "Iceberg", "icon": "🧊", "color": "#2f7fb5", "tagline": "Most of it stays below the surface", "question": "What is something you work hard at that people don't notice?", "image": "" },
+        { "id": "book-cover", "name": "Book Cover", "icon": "📕", "color": "#a3343b", "tagline": "Don't judge a book by its cover", "question": "Have you ever judged someone wrongly at first?", "image": "" },
+        { "id": "filter", "name": "Filter", "icon": "📱", "color": "#7b3fa0", "tagline": "What the screen shows vs. what's real", "question": "Do people show their real selves on social media?", "image": "" },
+        { "id": "backstage-crew", "name": "Backstage Crew", "icon": "🎬", "color": "#2b2b2b", "tagline": "The show can't run without them, but no one claps for them", "question": "Have you ever worked hard without getting recognition?", "image": "" },
+        { "id": "swan", "name": "Swan", "icon": "🦢", "color": "#3e8e8a", "tagline": "Calm above the water, paddling hard below", "question": "What looks easy in your life but is actually difficult?", "image": "" },
+        { "id": "mask", "name": "Mask", "icon": "🎭", "color": "#c27a1a", "tagline": "The face we choose to show", "question": "Why do people hide their struggles?", "image": "" },
+        { "id": "curtain", "name": "Curtain", "icon": "🎪", "color": "#8e1f2f", "tagline": "Pull it back and see what's really going on", "question": "If you could see behind the scenes of someone's life, whose life would you choose and why?", "image": "" },
+        { "id": "roots", "name": "Roots", "icon": "🌱", "color": "#4b7b43", "tagline": "Some things shape us long before we notice", "question": "What is something you learned about yourself growing up that you still believe today?", "image": "" },
+        { "id": "spotlight", "name": "Spotlight", "icon": "🔦", "color": "#d19a22", "tagline": "A closer look can change what we see", "question": "What part of your life do you wish people understood better?", "image": "" },
+        { "id": "patchwork", "name": "Patchwork", "icon": "🧩", "color": "#6754a3", "tagline": "Every piece tells part of the story", "question": "What experience changed the way you see someone close to you?", "image": "" }
+      ]
+    },
+    {
+      "id": "chocolates",
+      "name": "Turning Points (Chocolates)",
+      "subtitle": "Choose one of them below;",
+      "questions": [
+        { "id": "kitkat", "name": "KitKat", "color": "#d6232a", "question": "What is the first watershed you have crossed in your life?", "image": "" },
+        { "id": "ferrero-rocher", "name": "Ferrero Rocher", "color": "#b8862f", "question": "Do you think that staying in your comfort zone makes you more secure or jumping out of it makes you feel more secure?", "image": "" },
+        { "id": "kisses", "name": "Kisses", "color": "#8a8f98", "question": "How many turning points do you think we will encounter in our lives?", "image": "" },
+        { "id": "hershey", "name": "Hershey", "color": "#5a3a22", "question": "Did you prefer a life of rapid progress or a life of steady progress?", "image": "" },
+        { "id": "cadbury", "name": "Cadbury", "color": "#4b1f7a", "question": "If you had a dream and got back to the time you were facing a watershed, what will you feel and do?", "image": "" },
+        { "id": "milo", "name": "Milo", "color": "#2e8b3a", "question": "Do you think you are ready to face a new turning point now?", "image": "" },
+        { "id": "kinderjoy", "name": "Kinderjoy", "color": "#e2571e", "question": "Who is the person that leads you across the watershed you met?", "image": "" },
+        { "id": "snickers", "name": "Snickers", "color": "#73452d", "question": "What small decision ended up changing the direction of your life?", "image": "" },
+        { "id": "twix", "name": "Twix", "color": "#bf762e", "question": "Have you ever had to choose between two good opportunities? How did you decide?", "image": "" },
+        { "id": "maltesers", "name": "Maltesers", "color": "#9b4d3b", "question": "What setback helped you discover something about yourself?", "image": "" }
+      ]
+    }
+  ]
+}
